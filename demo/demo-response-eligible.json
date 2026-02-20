@@ -1,0 +1,25 @@
+{
+  "request_id": "req_demo_001",
+  "decision_state": "ELIGIBLE_PENDING_REVIEW",
+  "action": "ROUTE_TO_HUMAN",
+  "policy_binding": {
+    "policy_id": "refund-policy-v2",
+    "policy_version": "2.4.1"
+  },
+  "evidence_refs": [
+    {
+      "doc_id": "purchase-PUR-2024-98765",
+      "doc_span": "lines 1-12",
+      "relevance": "Confirms item purchase within 30-day return window"
+    }
+  ],
+  "claims_allowed": [
+    "eligibility_explanation"
+  ],
+  "claims_forbidden": [
+    "refund_processed",
+    "refund_approved"
+  ],
+  "user_message_key": "refund.eligible_pending_review",
+  "user_message": "Your request appears eligible for a refund. A specialist will review your case and follow up within one business day."
+}

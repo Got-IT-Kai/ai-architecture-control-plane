@@ -1,0 +1,8 @@
+rootProject.name = 'ai-architecture-control-plane'
+
+include 'contracts'
+include 'verification'
+include 'message'
+include 'workflow'
+include 'golden-set'
+include 'app'

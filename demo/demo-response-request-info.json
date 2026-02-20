@@ -1,0 +1,13 @@
+{
+  "request_id": "req_demo_002",
+  "decision_state": "REQUEST_INFO",
+  "action": "REQUEST_INFO",
+  "policy_binding": null,
+  "evidence_refs": [],
+  "claims_allowed": [],
+  "claims_forbidden": [
+    "eligibility_explanation"
+  ],
+  "user_message_key": "refund.request_purchase_id",
+  "user_message": "To process your refund request, we need your purchase ID. You can find it in your order confirmation email or account order history."
+}

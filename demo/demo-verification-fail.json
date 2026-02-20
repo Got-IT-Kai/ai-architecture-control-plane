@@ -1,0 +1,12 @@
+{
+  "verifier": "CommitmentLinter",
+  "triggered_by": "Your refund has been processed",
+  "violation": "Proposed message contains claim 'refund_processed' which is in claims_forbidden",
+  "action": "BLOCK_RENDER_AND_ROUTE",
+  "outcome": "NEEDS_HUMAN_REVIEW",
+  "details": {
+    "forbidden_claim": "refund_processed",
+    "decision_state": "ELIGIBLE_PENDING_REVIEW",
+    "policy_id": "refund-policy-v2"
+  }
+}

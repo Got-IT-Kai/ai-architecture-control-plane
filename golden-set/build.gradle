@@ -1,0 +1,8 @@
+dependencies {
+    implementation project(':contracts')
+    implementation project(':workflow')
+    implementation 'org.yaml:snakeyaml:2.3'
+
+    testImplementation project(':contracts')
+    testImplementation project(':workflow')
+}

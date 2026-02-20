@@ -1,0 +1,5 @@
+dependencies {
+    implementation project(':contracts')
+    implementation project(':verification')
+    implementation project(':message')
+}
